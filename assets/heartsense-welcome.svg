@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-labelledby="title description">
+  <title id="title">Heart health illustration</title>
+  <desc id="description">A teal heart with a pulse line and calm medical circles.</desc>
+  <defs>
+    <linearGradient id="softBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf8fb"/>
+      <stop offset="1" stop-color="#dceff4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#17324d" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <circle cx="260" cy="210" r="188" fill="url(#softBlue)"/>
+  <circle cx="260" cy="210" r="150" fill="#f8fcfd" opacity=".92"/>
+  <circle cx="97" cy="96" r="18" fill="#d1edf1"/>
+  <circle cx="426" cy="118" r="10" fill="#b8dde5"/>
+  <circle cx="418" cy="326" r="23" fill="#e1f2f4"/>
+  <path d="M120 276c34-17 55-14 78-2 24 12 43 12 68-4 28-18 50-17 73-3 25 15 44 13 66-2"
+        fill="none" stroke="#b8d5df" stroke-width="6" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <path d="M260 296c-14-10-97-66-97-137 0-37 27-61 61-61 19 0 31 9 36 20 5-11 17-20 36-20 34 0 61 24 61 61 0 71-83 127-97 137z"
+          fill="#117a78"/>
+    <path d="M260 280c-11-8-78-54-78-111 0-27 20-45 45-45 15 0 25 8 33 22 8-14 18-22 33-22 25 0 45 18 45 45 0 57-67 103-78 111z"
+          fill="#1d938f"/>
+  </g>
+  <path d="M102 214h79l18-31 25 72 24-104 24 63h92"
+        fill="none" stroke="#17324d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="102" cy="214" r="6" fill="#55c5bb"/>
+  <circle cx="364" cy="214" r="6" fill="#55c5bb"/>
+  <path d="M238 201h44" stroke="#f8fcfd" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+</svg>

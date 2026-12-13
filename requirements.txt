@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+plotly>=5
+shap>=0.54.1
+streamlit>=1.57
+bcrypt>=5.0

@@ -1,0 +1,14 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite3
+.streamlit/secrets.toml
+.DS_Store
+.idea/
+.idea/
+ModuleAnalysisCache*
+reports/test_predictions.csv
