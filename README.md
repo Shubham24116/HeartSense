@@ -150,3 +150,17 @@ streamlit run app.py
 ## Disclaimer
 
 HeartSense is an educational Machine Learning project. Its predictions must not be used for medical diagnosis, treatment decisions, or replacement of professional medical advice.
+
+## Application Screenshots
+
+### 1. Welcome Page
+![HeartSense Landing Page](screenshots/landing_page.png)
+
+### 2. Dashboard
+![HeartSense Dashboard](screenshots/dashboard.png)
+
+### 3. Patient Heart Assessment
+![HeartSense Assessment](screenshots/assessment.png)
+
+### 4. Model Insights
+![HeartSense Model Insights](screenshots/model_insights.png)
